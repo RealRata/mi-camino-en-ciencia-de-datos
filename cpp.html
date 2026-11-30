@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111827"><title>Ruta de C++ | Ciencia de Datos desde Cero</title>
+<style>
+:root{color-scheme:dark;--bg:#10151d;--panel:#19222d;--line:#2b3948;--text:#edf2f7;--muted:#a5b2c2;--accent:#83b7a1;--code:#0b1118;font-family:Inter,Segoe UI,system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#243b3a 0,transparent 40%),var(--bg);color:var(--text);line-height:1.65}.wrap{width:min(1050px,92%);margin:auto;padding:34px 0 70px}a{color:var(--accent)}.back{display:inline-block;margin-bottom:26px;text-decoration:none}.hero,.card{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:25px;margin:18px 0}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:1.4px;font-weight:700}h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}h2{font-size:22px;margin:0 0 10px}p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}.card{margin:0}.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--accent);font-size:12px}pre{overflow:auto;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:16px;color:#d9e8e2;font-size:13px}.steps{padding-left:20px;color:var(--muted)}.callout{border-left:3px solid var(--accent);padding:10px 16px;background:#1c302d;border-radius:0 10px 10px 0;color:#dcece5}footer{margin-top:30px;color:var(--muted);font-size:13px}
+</style></head><body><main class="wrap"><a class="back" href="index.html">← Volver a Ciencia de Datos desde Cero</a>
+<section class="hero"><span class="eyebrow">RUTA COMPLEMENTARIA · C++</span><h1>Aprende C++ paso a paso</h1><p>Aprende un lenguaje compilado que complementa Python cuando importan el rendimiento, los algoritmos y el procesamiento eficiente.</p><p class="tag">Nivel inicial → intermedio → aplicado</p></section>
+<section class="card"><h2>¿Para qué te servirá?</h2><p>En ciencia de datos, C++ puede apoyar bibliotecas de alto rendimiento, simulación, optimización y procesamiento intensivo. Python seguirá siendo la herramienta principal de la ruta.</p><p>Esta ruta es material complementario de aprendizaje; no sustituye el mapa curricular oficial ni implica que todas las carreras deban cursar C++.</p></section>
+<h2 style="margin:26px 0 14px">Ruta de estudio</h2><div class="grid">
+<article class="card"><span class="tag">01 · Fundamentos</span><h2>Primer programa</h2><p>Instalación de un compilador, estructura de un programa, entrada y salida, variables y tipos.</p><pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hola, C++!" &lt;&lt; endl;
+    return 0;
+}</code></pre></article>
+<article class="card"><span class="tag">02 · Lógica</span><h2>Decisiones y ciclos</h2><p>Condicionales, operadores, ciclos for/while, validación y resolución de problemas.</p><pre><code>for (int i = 1; i &lt;= 5; ++i) {
+    cout &lt;&lt; i * i &lt;&lt; endl;
+}</code></pre></article>
+<article class="card"><span class="tag">03 · Organización</span><h2>Funciones y colecciones</h2><p>Funciones, arreglos, strings, vector, referencias y separación del código en archivos.</p><pre><code>#include &lt;vector&gt;
+#include &lt;iostream&gt;
+int main() {
+  std::vector&lt;double&gt; datos{4, 7, 9};
+  double suma = 0;
+  for (double x : datos) suma += x;
+  std::cout &lt;&lt; suma / datos.size();
+}</code></pre></article>
+<article class="card"><span class="tag">04 · Estructuras</span><h2>POO y estructuras de datos</h2><p>Clases, objetos, encapsulamiento, pilas, colas, listas, mapas y complejidad algorítmica.</p></article>
+<article class="card"><span class="tag">05 · Herramientas</span><h2>Desarrollo profesional</h2><p>Compilación, depuración, Git, pruebas, CMake y lectura de documentación técnica.</p></article>
+<article class="card"><span class="tag">06 · Aplicación</span><h2>Proyecto integrador</h2><p>Construye una aplicación de consola que lea un CSV, valide registros, calcule estadísticas y exporte un resumen.</p></article>
+</div>
+<section class="card"><h2>Plan de práctica sugerido</h2><ol class="steps"><li>Estudia 30–45 minutos y escribe el código tú mismo.</li><li>Resuelve 3 ejercicios cortos por tema.</li><li>Explica con tus palabras por qué funciona el programa.</li><li>Guarda cada proyecto en Git y documenta cómo compilarlo.</li><li>Avanza al siguiente módulo cuando puedas resolver un ejercicio sin copiar.</li></ol><div class="callout">Consejo: usa un compilador moderno compatible con C++17 o C++20 y activa las advertencias durante la práctica.</div></section>
+<footer>Contenido educativo de Ciencia de Datos desde Cero. Los ejemplos son introductorios y deben compilarse en un entorno C++.</footer></main></body></html>
