@@ -16,8 +16,30 @@ body>header.topbar.sidebar>#mainNav>a:hover{background:#343b43!important;color:#
 body>header.topbar.sidebar>.menu-toggle{display:none!important}
 @media(max-width:760px){body:has(>header.topbar.sidebar){padding-left:218px!important}body>header.topbar.sidebar{width:218px!important;padding:18px 10px!important;gap:12px!important}body>header.topbar.sidebar>#mainNav>a{font-size:11px!important;min-height:38px!important;padding:8px 6px!important}}
 </style><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script><script src="script.js?v=economia-mundial-20261123" defer></script>
+<style id="realrata-shared-workspace">
+.global-workspace-nav{position:fixed;top:0;left:230px;right:0;height:56px;z-index:2147483000;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 26px;background:rgba(16,19,27,.96);border-bottom:1px solid #30394a;color:#edf0f7;font:13px/1.2 Inter,ui-sans-serif,system-ui,sans-serif;box-sizing:border-box;backdrop-filter:blur(16px)}
+.global-workspace-nav a{color:#c4cbd6;text-decoration:none}.global-workspace-nav a:hover{color:#9ad8c5}
+.workspace-brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.8px;white-space:nowrap}
+.workspace-brand small{display:block;color:#8d99aa;font-size:9px;letter-spacing:1.8px;margin-top:3px}
+.workspace-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:linear-gradient(145deg,#b6e4d4,#7faeaa);color:#14201f;font-weight:900}
+.workspace-links{display:flex;align-items:center;gap:clamp(10px,2vw,24px);white-space:nowrap}
+.workspace-links a{font-size:12px}
+@media(max-width:760px){.global-workspace-nav{left:0!important;height:auto;min-height:56px;padding:9px 12px;align-items:flex-start;flex-direction:column;gap:8px}.workspace-links{width:100%;overflow-x:auto;padding-bottom:3px;gap:17px}.workspace-links a{font-size:11px;flex:none}}
+
+.global-workspace-nav{left:230px}
+main#inicio{padding-top:56px}
+@media(max-width:760px){main#inicio{padding-top:94px}}
+</style>
 </head>
 <body>
+<nav class="global-workspace-nav" aria-label="Centro RealRata">
+  <a class="workspace-brand" href="https://realrata.github.io/university-hub/"><span class="workspace-mark">R</span><span>REALRATA <small>WORKSPACE</small></span></a>
+  <div class="workspace-links">
+    <a href="https://realrata.github.io/university-hub/">Centro</a><a href="https://realrata.github.io/university-hub/frontend/">University Hub</a>
+    <a href="#inicio" target="_blank" rel="noopener">Ciencia de Datos</a>
+    <a href="https://realrata.github.io/university-hub/finanzas/">Analizador de gastos</a>
+  </div>
+</nav>
 <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M4 5.5v14A2.5 2.5 0 0 1 6.5 17H20M8 7h8"/></symbol>
